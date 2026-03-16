@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card-container">
+  <!-- corner accents -->
+  <div class="corner-tl"></div>
+  <div class="corner-tr"></div>
+  <div class="corner-bl"></div>
+  <div class="corner-br"></div>
+
+  <!-- scan line -->
+  <div class="scan-line"></div>
+
+  <!-- side accent bars -->
+  <div class="side-left"></div>
+  <div class="side-right"></div>
+
+  <!-- top/bottom bars -->
+  <div class="top-bar"></div>
+  <div class="bot-bar"></div>
+
+  <!-- CARD -->
+  <div class="card" id="card">
+
+    <!-- HEADER — click to toggle -->
+    <div class="card-header" id="header" onclick="toggleCard()">
+      <span class="header-icon">⊣</span>
+      <span class="header-title">LOGIN</span>
+      <span class="header-heart">♥</span>
+    </div>
+
+    <!-- FORM -->
+    <div class="card-body">
+      <div class="input-group">
+        <input type="text" placeholder="Username" autocomplete="off">
+      </div>
+      <div class="input-group">
+        <input type="password" placeholder="Password">
+      </div>
+      <button class="btn-signin" onclick="doSignIn()">Sign in</button>
+      <div class="form-footer">
+        <a href="#" class="forgot-link">Forgot Password</a>
+        <a href="#" class="signup-link">Sign up</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"> </script>
+</body>
+</html>
